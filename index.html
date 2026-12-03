@@ -1355,7 +1355,7 @@
       color: var(--text-secondary);
     }
 
-    /* Early Access Page */
+    /* Order & Early Access Pages */
     .waitlist-card {
       background: var(--hero-card-bg);
       color: #FFFFFF;
@@ -1367,6 +1367,21 @@
       margin: 0 auto;
     }
 
+    .launch-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(105, 210, 196, 0.16);
+      border: 1px solid var(--mint-aqua);
+      color: var(--mint-aqua);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      margin-bottom: 16px;
+    }
+
     .waitlist-card h2 {
       font-size: clamp(26px, 4vw, 38px);
       font-weight: 900;
@@ -1375,9 +1390,35 @@
 
     .waitlist-card p {
       color: rgba(255, 255, 255, 0.8);
-      max-width: 540px;
+      max-width: 560px;
       margin: 0 auto 24px;
       font-size: 15px;
+    }
+
+    .launch-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      max-width: 720px;
+      margin: 0 auto 26px;
+      text-align: start;
+    }
+
+    .launch-step {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(59, 146, 200, 0.4);
+      border-radius: 14px;
+      padding: 14px;
+      font-size: 12.5px;
+    }
+
+    .launch-step span.status-tag {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--mint-aqua);
+      text-transform: uppercase;
+      margin-bottom: 4px;
     }
 
     .waitlist-form {
@@ -1468,7 +1509,7 @@
       .finish-selector {
         justify-content: center;
       }
-      .pillars-grid, .specs-grid, .story-values, .sync-grid, .perks-grid {
+      .pillars-grid, .specs-grid, .story-values, .sync-grid, .perks-grid, .launch-steps {
         grid-template-columns: 1fr;
       }
       .box-grid {
@@ -1506,6 +1547,10 @@
             <button type="button" class="dropdown-item" data-page="our-story" onclick="selectMenuPage('our-story')" role="menuitem">
               <span data-en="Our story" data-ar="قصتنا">Our story</span>
               <span>✨</span>
+            </button>
+            <button type="button" class="dropdown-item" data-page="order" onclick="selectMenuPage('order')" role="menuitem">
+              <span data-en="Order" data-ar="الطلب">Order</span>
+              <span>🛍️</span>
             </button>
             <button type="button" class="dropdown-item" data-page="faq" onclick="selectMenuPage('faq')" role="menuitem">
               <span data-en="FAQ" data-ar="الأسئلة الشائعة">FAQ</span>
@@ -1883,7 +1928,59 @@
       </section>
     </div>
 
-    <!-- ================= PAGE 3: FAQ (ALL COLLAPSED BY DEFAULT) ================= -->
+    <!-- ================= PAGE 3: ORDER (LAUNCHING SOON) ================= -->
+    <div id="page-order" class="page-view">
+      <section class="page-section">
+        <div class="waitlist-card">
+          <div class="launch-pill" data-en="🚀 LAUNCHING SOON • BATCH 1 PRE-RELEASE" data-ar="🚀 الإطلاق قريباً • الحجز المسبق للدفعة الأولى">🚀 LAUNCHING SOON • BATCH 1 PRE-RELEASE</div>
+          <h2 data-en="AquaSense Pro is launching soon." data-ar="زجاجة أكوا سينس برو ستنطلق قريباً.">AquaSense Pro is launching soon.</h2>
+          <p data-en="Orders are not open just yet—we’re completing final calibration and quality testing for our first production batch. Leave your email below to reserve priority ordering and be the first to know when checkout opens." data-ar="الطلب المباشر غير متاح حالياً — نضع الآن اللمسات النهائية على المعايرة واختبارات الجودة لأول دفعة إنتاج. سجّل بريدك الإلكتروني لحجز أولوية الطلب وإبلاغك فور فتح باب الشراء.">
+            Orders are not open just yet—we’re completing final calibration and quality testing for our first production batch. Leave your email below to reserve priority ordering and be the first to know when checkout opens.
+          </p>
+
+          <div class="launch-steps">
+            <div class="launch-step">
+              <span class="status-tag" data-en="✓ COMPLETED" data-ar="✓ مكتمل">✓ COMPLETED</span>
+              <strong style="display:block; margin-bottom:2px;" data-en="Hardware & UV-C Lab Tests" data-ar="اختبارات الهاردوير و UV-C">Hardware & UV-C Lab Tests</strong>
+              <span style="color:rgba(255,255,255,0.72);" data-en="275nm UV-C & ±5 ml sensors verified." data-ar="تم التحقق من دقة المستشعرات والتعقيم.">275nm UV-C & ±5 ml sensors verified.</span>
+            </div>
+            <div class="launch-step">
+              <span class="status-tag" data-en="● IN PROGRESS" data-ar="● قيد التنفيذ">● IN PROGRESS</span>
+              <strong style="display:block; margin-bottom:2px;" data-en="Batch 1 Final Assembly" data-ar="التجميع النهائي للدفعة الأولى">Batch 1 Final Assembly</strong>
+              <span style="color:rgba(255,255,255,0.72);" data-en="316L steel & BLE 5.3 pairing QA." data-ar="فحص الجودة النهائي للهيكل والتطبيق.">316L steel & BLE 5.3 pairing QA.</span>
+            </div>
+            <div class="launch-step">
+              <span class="status-tag" data-en="⏳ COMING SOON" data-ar="⏳ قريباً">⏳ COMING SOON</span>
+              <strong style="display:block; margin-bottom:2px;" data-en="Official Storefront Launch" data-ar="فتح باب الطلب الرسمي">Official Storefront Launch</strong>
+              <span style="color:rgba(255,255,255,0.72);" data-en="Waitlist members order 48h early." data-ar="أعضاء القائمة يطلبون قبل الجميع بـ 48 ساعة.">Waitlist members order 48h early.</span>
+            </div>
+          </div>
+
+          <form id="orderForm" class="waitlist-form">
+            <input type="email" id="orderEmailInput" required placeholder="Your email address" />
+            <button type="submit" data-en="Notify Me at Launch →" data-ar="أبلغني عند الإطلاق →">Notify Me at Launch →</button>
+          </form>
+          <small id="orderMsg" style="color:var(--mint-aqua);" data-en="No payment today—we’ll email your private order link the moment AquaSense launches." data-ar="لا يوجد أي دفع اليوم — سنرسل لك رابط الطلب الخاص فور إطلاق أكوا سينس.">No payment today—we’ll email your private order link the moment AquaSense launches.</small>
+
+          <div class="perks-grid">
+            <div class="perk-pill">
+              <strong data-en="🏷️ 25% Founder’s Discount" data-ar="🏷️ خصم 25% للمؤسسين">🏷️ 25% Founder’s Discount</strong>
+              <span data-en="Exclusive early-bird pricing on AquaSense Pro." data-ar="سعر حصري للحجز المبكر على أكوا سينس برو.">Exclusive early-bird pricing on AquaSense Pro.</span>
+            </div>
+            <div class="perk-pill">
+              <strong data-en="✍️ Free Laser Engraving" data-ar="✍️ نقش ليزر مجاني">✍️ Free Laser Engraving</strong>
+              <span data-en="Personalize your bottle chassis with your name or initials." data-ar="أضف اسمك أو أحرفك الأولى مجاناً على هيكل الزجاجة.">Personalize your bottle chassis with your name or initials.</span>
+            </div>
+            <div class="perk-pill">
+              <strong data-en="🚀 Batch 1 Priority Delivery" data-ar="🚀 أولوية الشحن للدفعة الأولى">🚀 Batch 1 Priority Delivery</strong>
+              <span data-en="48-hour early checkout access before public release." data-ar="أولوية الشراء قبل 48 ساعة من الإطلاق العام.">48-hour early checkout access before public release.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= PAGE 4: FAQ (ALL COLLAPSED BY DEFAULT) ================= -->
     <div id="page-faq" class="page-view">
       <section class="page-section">
         <div class="section-header">
@@ -1931,7 +2028,7 @@
       </section>
     </div>
 
-    <!-- ================= PAGE 4: EARLY ACCESS ================= -->
+    <!-- ================= PAGE 5: EARLY ACCESS ================= -->
     <div id="page-early-access" class="page-view">
       <section class="page-section">
         <div class="waitlist-card">
@@ -2070,6 +2167,8 @@
       });
 
       document.getElementById('emailInput').placeholder =
+        currentLang === 'ar' ? 'أدخل بريدك الإلكتروني' : 'Your email address';
+      document.getElementById('orderEmailInput').placeholder =
         currentLang === 'ar' ? 'أدخل بريدك الإلكتروني' : 'Your email address';
 
       document.getElementById('hotspotText').innerHTML = hotspotData[currentHotspotIdx][currentLang];
@@ -2288,6 +2387,18 @@
       updateHydrationCalc();
     });
 
+    // Order Page Form Handler
+    document.getElementById('orderForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('orderEmailInput').value.trim();
+      if (!email) return;
+      document.getElementById('orderMsg').textContent =
+        currentLang === 'ar'
+          ? `✅ تم الحجز! سنرسل رابط الطلب الخاص إلى (${email}) فور إطلاق أكوا سينس.`
+          : `✅ Priority spot reserved! We'll email your private order link to ${email} as soon as AquaSense launches.`;
+      document.getElementById('orderEmailInput').value = '';
+    });
+
     // Early Access Form Handler
     document.getElementById('waitlistForm').addEventListener('submit', (e) => {
       e.preventDefault();
@@ -2304,7 +2415,7 @@
     updateDemoCard();
     updateHydrationCalc();
     const initialHash = window.location.hash.replace('#', '');
-    if (['home', 'the-bottle', 'our-story', 'faq', 'early-access'].includes(initialHash)) {
+    if (['home', 'the-bottle', 'our-story', 'order', 'faq', 'early-access'].includes(initialHash)) {
       selectMenuPage(initialHash);
     }
   </script>
